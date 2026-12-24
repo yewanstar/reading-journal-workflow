@@ -1,22 +1,24 @@
 ![Reading Journal Workflow](cover.png)
 
-[简体中文](../README.md) · [Sample handoff](../examples/README.md) · [Blank template](../references/run-template.md) · [Agent instructions](../SKILL.md)
+[简体中文](../README.md) · [Sample handoff (ZH)](../examples/README.md) · [Blank template (ZH)](../references/run-template.md) · [Agent instructions (ZH)](../SKILL.md)
 
 # Pick up the next issue where you left off
 
-A weekly digest often ends with a finished article, a transcript waiting for edits and a saved link nobody has read yet. This skill helps the next editor use those files, preserve the queue and check what readers can actually open.
+Start with last week’s unfinished drafts, transcripts and saved links. This editorial workflow guides an agent through checking sources, drafting introductions and leaving the next editor a list of unfinished stories.
+
+This repository provides instructions and a handoff template for your own site. The screenshot below shows an earlier reading room project. The application and content library are not included.
 
 ![An earlier reading room page with an artwork, a Chinese introduction and a link to the source](../examples/images/桌面-漫游.jpg)
 
-This is a historical interface from an existing project. The repository ships an editorial workflow and a handoff template. Bring your own site, content, permissions and publishing tools.
-
 ## Try a local handoff
 
-The [Skills CLI](https://github.com/vercel-labs/skills) requires Node.js 22.20+.
+For Codex, run this in your project with [Skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20+). Other agents can read [SKILL.md](../SKILL.md) from a full checkout.
 
 ```sh
 npx skills add yewanstar/reading-journal-workflow -a codex
 ```
+
+Start with a folder of source material. Include the previous handoff and candidate list if available.
 
 > Use $reading-journal-workflow to continue this issue. Read the latest handoff and local candidate list, reuse existing transcripts and check authors, captions and original links. Keep unfinished entries in the queue. Prepare a draft and a handoff without publishing.
 
